@@ -287,7 +287,7 @@ footer b{color:#fff}
     <p class="lead">Message our team on WhatsApp. Pwede mag-Taglish.</p>
     <a class="btn" href="https://wa.me/639673063477" target="_blank" rel="noopener">Message us on WhatsApp</a>
   </div>
-  <div><details><summary>Can kids, seniors and PWDs get a discount?</summary><p>Kids 0–2 join free. Kids 3–5, seniors and PWDs get a discount depending on group size. Bring a valid ID.</p></details><details><summary>How much is a private boat in Port Barton?</summary><p>₱7,000 for 2 guests, plus ₱2,000 for each extra guest.</p></details><details><summary>Which fees are extra in El Nido?</summary><p>For Tours A to D, the ETDF is ₱400 per guest, valid for 5 days. Tours A and D also have a ₱200 lagoon entrance fee per guest. Both are added to your quote. Kayak rental is optional at ₱300 per kayak, good for 2, paid at the lagoon.</p></details><details><summary>Do I pay when I send a request?</summary><p>No. We confirm your slots and final quote first.</p></details></div>
+  <div><details><summary>Can kids, seniors and PWDs get a discount?</summary><p>Kids 0–2 join free. Kids 3–5, seniors and PWDs get a discount depending on group size. Bring a valid ID.</p></details><details><summary>How much is a private boat in Port Barton?</summary><p>₱7,500 for 2 guests, plus ₱2,000 for each extra guest.</p></details><details><summary>Which fees are extra in El Nido?</summary><p>For Tours A to D, the ETDF is ₱400 per guest, valid for 5 days. Tours A and D also have a ₱200 lagoon entrance fee per guest. Both are added to your quote. Kayak rental is optional at ₱300 per kayak, good for 2, paid at the lagoon.</p></details><details><summary>Do I pay when I send a request?</summary><p>No. We confirm your slots and final quote first.</p></details></div>
 </div></section>
 
 <footer class="band"><div class="wrap">
@@ -357,7 +357,7 @@ ADDONS.forEach((a,i)=>S.push({id:'add'+i,cat:'add',name:a,place:'Add-on for any 
 const CATS=[['all','All'],['pb','Port Barton & San Vicente'],['en','El Nido'],['pp','Puerto Princesa'],['more','Coron, Balabac & custom'],['adv','Adventure'],['go','Transport & bookings'],['add','Add-ons']];
 const byId=Object.fromEntries(S.map(s=>[s.id,s]));
 
-const privOf=s=>s.priv===true?{base:7000,extra:2000}:s.priv;
+const privOf=s=>s.priv===true?{base:7500,extra:2000}:s.priv;
 const optName=(s,o)=>s.optLbl?s.optLbl[o=='private'?1:0]:(o=='private'?'Private boat':'Joiner');
 const priceLabel=s=>s.tiers?`From ${peso(Math.min(...s.tiers))}<small> / person</small>`:s.price?`${peso(s.price)}<small> / person</small>`:'<small>Price on request</small>';
 const li=a=>a&&a.length?'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'';
