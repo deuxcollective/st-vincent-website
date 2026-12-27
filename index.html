@@ -234,7 +234,7 @@ footer b{color:#fff}
     <div class="swap"><p class="kicker on">San Vicente · Port Barton · El Nido</p><p class="kicker">El Nido</p><p class="kicker">Port Barton &amp; San Vicente</p></div>
     <h1>Your Palawan escape <span>starts here</span></h1>
     <div class="swap"><p class="on">Pick your tours, see your total right away, and send your request with no payment yet.</p><p>Wake up to lagoons, reefs and island hopping. Pick your date and we'll confirm your slots.</p><p>Trade the crowds for German Island, sandbars and quiet beaches. Send your dates today.</p></div>
-    <div class="row"><a class="btn" href="#tours">Book your trip</a><a class="btn ghost" href="https://wa.me/639673063477" target="_blank" rel="noopener">Message us</a></div>
+    <div class="row"><a class="btn" href="#tours">Book your trip</a><a class="btn ghost" href="https://wa.me/639614689666" target="_blank" rel="noopener">Message us</a></div>
   </div></div>
   <div class="hctl" id="hctl" role="group" aria-label="Photo slides"><button type="button" data-s="0" aria-pressed="true" aria-label="Slide 1"><i></i></button><button type="button" data-s="1" aria-pressed="false" aria-label="Slide 2"><i></i></button><button type="button" data-s="2" aria-pressed="false" aria-label="Slide 3"><i></i></button><button type="button" id="hplay" aria-label="Pause slides"></button></div>
 </header>
@@ -242,7 +242,7 @@ footer b{color:#fff}
 <div class="trust"><div class="wrap">
   <span><b>DOT accredited</b> · DTI registered</span>
   <span>Public Market, Poblacion, San Vicente, Palawan</span>
-  <span>WhatsApp 0967 306 3477</span>
+  <span>WhatsApp 0961 468 9666</span>
 </div></div>
 
 <section class="band dest" id="places"><div class="wrap">
@@ -285,14 +285,14 @@ footer b{color:#fff}
   <div>
     <h2 style="color:#fff">Questions before you book?</h2>
     <p class="lead">Message our team on WhatsApp. Pwede mag-Taglish.</p>
-    <a class="btn" href="https://wa.me/639673063477" target="_blank" rel="noopener">Message us on WhatsApp</a>
+    <a class="btn" href="https://wa.me/639614689666" target="_blank" rel="noopener">Message us on WhatsApp</a>
   </div>
   <div><details><summary>Can kids, seniors and PWDs get a discount?</summary><p>Kids 0–2 join free. Kids 3–5, seniors and PWDs get a discount depending on group size. Bring a valid ID.</p></details><details><summary>How much is a private boat in Port Barton?</summary><p>₱7,500 for 2 guests, plus ₱2,000 for each extra guest.</p></details><details><summary>Which fees are extra in El Nido?</summary><p>For Tours A to D, the ETDF is ₱400 per guest, valid for 5 days. Tours A and D also have a ₱200 lagoon entrance fee per guest. Both are added to your quote. Kayak rental is optional at ₱300 per kayak, good for 2, paid at the lagoon.</p></details><details><summary>Do I pay when I send a request?</summary><p>No. We confirm your slots and final quote first.</p></details></div>
 </div></section>
 
 <footer class="band"><div class="wrap">
   <div><b>St. Vincent Travel &amp; Tours</b><br>Public Market, Poblacion, San Vicente, Palawan<br>DOT accredited · DTI registered</div>
-  <div><b>Contact</b><br>WhatsApp 0967 306 3477 · 0961 468 9666<br>Call 0963 868 3177<br>infosvtravelandtours@gmail.com</div>
+  <div><b>Contact</b><br>WhatsApp 0961 468 9666<br>Call 0963 868 3177<br>infosvtravelandtours@gmail.com</div>
   <div><b>Destinations</b><br>Port Barton · San Vicente · El Nido · Puerto Princesa · Coron · Balabac</div>
 </div></footer>
 
@@ -369,7 +369,7 @@ function card(s){
   return `<article class="card"><span class="place">${esc(s.place)}</span><h3>${esc(s.name)}</h3><span class="tag">${esc(s.dur)}</span>
   <div class="price">${priceLabel(s)}</div>${top?`<p class="note" style="margin:0">${esc(top)}</p>`:''}
   ${det?`<details><summary>What's included</summary>${det}</details>`:''}
-  <div class="act"><button type="button" data-add="${s.id}" class="${inQ(s.id)?'added':''}" aria-pressed="${inQ(s.id)}">${inQ(s.id)?'In your quote':'Add to quote'}</button>${s.cat=='add'?'':`<a class="btn quiet" target="_blank" rel="noopener" href="https://wa.me/639673063477?text=${encodeURIComponent('Hi St. Vincent! I have a question about '+s.name+'.')}">Ask us</a>`}</div></article>`;
+  <div class="act"><button type="button" data-add="${s.id}" class="${inQ(s.id)?'added':''}" aria-pressed="${inQ(s.id)}">${inQ(s.id)?'In your quote':'Add to quote'}</button>${s.cat=='add'?'':`<a class="btn quiet" target="_blank" rel="noopener" href="https://wa.me/639614689666?text=${encodeURIComponent('Hi St. Vincent! I have a question about '+s.name+'.')}">Ask us</a>`}</div></article>`;
 }
 let cat='all';
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -501,7 +501,7 @@ function draftRequest(){
 }
 $('q-copy').addEventListener('click',()=>{if(!Q.items.length)return;navigator.clipboard.writeText(bookingText(draftRequest())).then(()=>$('q-copy').textContent='Copied').catch(()=>{})});
 function showFallback(d,why){
-  $('b-out').innerHTML=`<div class="msg err">${esc(why)}</div><p class="note">Send these details to us on WhatsApp 0967 306 3477 or email infosvtravelandtours@gmail.com:</p><pre class="copy" id="b-txt"></pre><button type="button" class="quiet" id="b-copy">Copy details</button>`;
+  $('b-out').innerHTML=`<div class="msg err">${esc(why)}</div><p class="note">Send these details to us on WhatsApp 0961 468 9666 or email infosvtravelandtours@gmail.com:</p><pre class="copy" id="b-txt"></pre><button type="button" class="quiet" id="b-copy">Copy details</button>`;
   $('b-txt').textContent=bookingText(d);
   $('b-copy').onclick=()=>navigator.clipboard.writeText(bookingText(d)).then(()=>$('b-copy').textContent='Copied').catch(()=>{});
 }
